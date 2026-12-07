@@ -1,5 +1,6 @@
 {
   "baseFontSize": 21,
   "theme": "moonstone",
-  "cssTheme": "Phycat"
+  "cssTheme": "Phycat",
+  "showRibbon": true
 }
